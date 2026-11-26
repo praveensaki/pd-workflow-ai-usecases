@@ -1,0 +1,15 @@
+rank,uc_id,step_id,use_case,value,feasibility,risk,priority
+1,UC08,S4,Design review summary and action list,3.67,4.33,2.33,72.5
+2,UC01,S1,Requirement extraction from specifications,4.0,4.0,2.67,70.83
+3,UC03,S1,Requirement quality check,3.33,4.0,2.33,66.25
+4,UC02,S1,Standards question answering,3.67,3.33,3.0,59.58
+5,UC06,S3,Design guideline search,3.67,3.33,3.33,57.5
+6,UC11,S6,Test plan generation from requirements,3.67,3.0,3.0,56.67
+7,UC12,S6,Test report search and summary,3.0,3.33,2.67,55.0
+8,UC14,S8,Engineering change impact assessment,4.33,2.33,3.67,53.33
+9,UC09,S4,Gate checklist pre-check,3.33,3.0,3.0,53.33
+10,UC10,S5,DFMEA drafting from earlier DFMEAs,3.67,3.0,3.67,52.5
+11,UC05,S2,Concept comparison drafting,2.67,3.67,3.0,52.5
+12,UC04,S2,Lessons-learned retrieval,3.67,2.33,3.0,50.83
+13,UC07,S3,Calculation report drafting,3.0,3.0,3.67,45.83
+14,UC13,S7,Supplier question answering,3.0,3.0,3.67,45.83

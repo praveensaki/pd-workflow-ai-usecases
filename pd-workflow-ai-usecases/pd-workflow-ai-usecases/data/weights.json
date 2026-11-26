@@ -1,0 +1,15 @@
+{
+  "weights": {
+    "value": 0.4,
+    "feasibility": 0.35,
+    "low_risk": 0.25
+  },
+  "shortlist": {
+    "size": 4,
+    "max_risk": 3.5
+  },
+  "sensitivity": {
+    "step": 0.05,
+    "max_change": 0.1
+  }
+}

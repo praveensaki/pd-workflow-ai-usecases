@@ -1,0 +1,5 @@
+rank,uc_id,step_id,use_case,value,feasibility,risk,priority
+1,UC08,S4,Design review summary and action list,3.67,4.33,2.33,72.5
+2,UC01,S1,Requirement extraction from specifications,4.0,4.0,2.67,70.83
+3,UC03,S1,Requirement quality check,3.33,4.0,2.33,66.25
+4,UC02,S1,Standards question answering,3.67,3.33,3.0,59.58
